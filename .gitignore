@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+package-lock.json
+*.log
+.DS_Store
+roadmap.md
+Qwen3.8-27B推理模式调查报告.md
+AGENTS.md
