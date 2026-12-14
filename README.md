@@ -17,7 +17,7 @@ DSH Web 端的模型可见性管理插件。不用再走「头像 → 设置 →
 
 ## 安装
 
-需要 DSH `0.2.1-rc.5` 的 web profile，并且已配置 pi-ai 提供商。
+需要 DSH `0.3.0-rc.2` 的 web profile，并且已配置 pi-ai 提供商。
 
 ```bash
 dsh plugin --profile web add github:Sunhelter/dsh-model-manager
@@ -78,7 +78,7 @@ src/client/
 
 ## 兼容性
 
-设计基于 DSH `0.2.1-rc.5` 的 slot、Remote 与 settings 语义，升级 DSH 后如果 slot 名或
+设计基于 DSH `0.3.0-rc.2` 的 slot、Remote 与 settings 语义，升级 DSH 后如果 slot 名或
 Remote 方法签名变化，需要按新版类型重新核对注入点；插件不修改 DSH 本体，也不注册
 任何 HTTP 路由。
 
